@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "id": "provider-usage",
   "name": "Provider Usage",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "execution": "trusted-worker",
   "description": "Every provider you run \u2014 Codex, Claude, OpenCode, Devin, Antigravity \u2014 with what its sessions spent: 7/30/90-day token totals by harness, model and project, plus each account's rate-limit windows, reset times and one press to switch.",
   "author": {
@@ -63,7 +63,7 @@
   ],
   "cover": {
     "path": "images/cover.png",
-    "alt": "Provider Usage in an Orca window: 7-day token totals by harness and a daily chart, beside the accounts view with each rate-limit window"
+    "alt": "Provider Usage in an Orca window: the Usage view with 7-day token totals by harness, model and project beside the Accounts view with each rate-limit window"
   },
   "screenshots": [
     {
