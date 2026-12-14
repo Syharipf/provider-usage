@@ -6,11 +6,11 @@
   "execution": "trusted-worker",
   "description": "Every provider you run \u2014 Codex, Claude, OpenCode, Devin, Antigravity \u2014 with what its sessions spent: 7/30/90-day token totals by harness, model and project, plus each account's rate-limit windows, reset times and one press to switch.",
   "author": {
-    "name": "syharipf",
-    "url": "https://github.com/syharipf"
+    "name": "Syharipf",
+    "url": "https://github.com/Syharipf"
   },
   "license": "MIT",
-  "repository": "https://github.com/syharipf/provider-usage",
+  "repository": "https://github.com/Syharipf/provider-usage",
   "icon": "images/icon.png",
   "engines": {
     "orca": ">=1.4.248"
