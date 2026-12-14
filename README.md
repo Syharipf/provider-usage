@@ -42,11 +42,13 @@ Every managed provider account Orca knows, and what its sessions spent. Two view
 - **Status bar.** The item shows the active account's short window, names the emptiest alternative
   once the active one passes 70 %, and its tooltip lists every account plus the token total.
 - **Switch, and the restart it implies.** `accounts.select` runs `orca account select`. Orca binds an
-  account when a session starts, so a session already running keeps the old one — which Orca does not
-  say anywhere. The panel therefore answers with both a callout and a desktop notification: it counts
-  the live sessions of that harness in the focused workspace (`agents.list`, filtered to the provider
-  being switched) and says how many need a restart to move over. With none running it says so
-  instead of warning about nothing. Needs `agent:read` and `notifications:show`.
+  account when a session starts, so a session already running keeps the old one. Like Orca's own
+  switcher, the panel asks before it moves: when live sessions of that harness exist in the focused
+  workspace (`agents.list`, filtered to the provider), it names the count and offers *Switch anyway*
+  or *Keep the current one*. After the switch it says which status-bar control restarts them
+  (Orca's own *Restart Session* / *Restart N Sessions*), because the plugin API has no call that can
+  restart a session itself. With none running it switches straight away. Needs `agent:read` and
+  `notifications:show`.
 
 A right-sidebar panel (`src/panel.tsx`) and the plugin's own worker (`src/worker.ts`). The panel asks
 with `plugin.request`, the worker answers with `orca.panels.handle` and tells every open panel with

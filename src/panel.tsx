@@ -42,6 +42,12 @@ const filter = atom('account-filter', 'all', { persist: 'storage' })
  * already running keeps the account it launched with, because Orca binds an account at launch.
  */
 const switched = atom<{ name: string; running: number } | null>(null)
+/**
+ * A switch waiting on the person because sessions of that harness are still running. Orca asks this
+ * before it moves an account; a plugin cannot restart a session (the host API has no such call), so
+ * the honest thing is to ask first and then point at the control that can.
+ */
+const pending = atom<{ account: Account; running: number } | null>(null)
 
 /**
  * The vendor's own mark per harness, keyed by the provider id Orca reports. Marks that are
@@ -465,7 +471,21 @@ async function runningSessions(provider: string): Promise<number> {
   }
 }
 
+/** Asks first when sessions would be left behind, then switches. */
+async function requestSwitch(account: Account): Promise<void> {
+  if (read(busy) !== null) return
+  set(busy, account.id)
+  const running = await runningSessions(account.provider)
+  set(busy, null)
+  if (running > 0) {
+    set(pending, { account, running })
+    return
+  }
+  await switchTo(account)
+}
+
 async function switchTo(account: Account): Promise<void> {
+  set(pending, null)
   set(busy, account.id)
   set(error, null)
   try {
@@ -487,9 +507,9 @@ async function switchTo(account: Account): Promise<void> {
         title: `Now launching agents on ${name}`,
         body:
           running > 0
-            ? `${running} session${running === 1 ? ' is' : 's are'} still on the old account. Restart ${
-                running === 1 ? 'it' : 'them'
-              } to move over.`
+            ? `${running} session${running === 1 ? ' is' : 's are'} still on the old account. Orca's status bar offers Restart ${
+                running === 1 ? 'Session' : `${running} Sessions`
+              } to move ${running === 1 ? 'it' : 'them'} over.`
             : 'Sessions already running keep the account they started with. Start a new one to use this account.'
       })
       .catch(() => {})
@@ -509,7 +529,7 @@ function SwitchButton({ account, label }: { account: Account; label?: string }) 
       icon={account.active ? 'check' : 'agent'}
       disabled={account.active || pending || read(busy) !== null}
       tooltip="New agent launches on this host use this account"
-      onPress={() => void switchTo(account)}
+      onPress={() => void requestSwitch(account)}
     >
       {account.active ? 'In use' : pending ? 'Switching…' : (label ?? 'Switch')}
     </Button>
@@ -849,6 +869,7 @@ export default function Panel() {
   const state = read(snapshot)
   const message = read(error)
   const notice = read(switched)
+  const waiting = read(pending)
   const tab = read(view)
   const slice = state?.slices[read(range)] ?? emptySlices()[read(range)]
 
@@ -856,17 +877,49 @@ export default function Panel() {
     <Stack gap="md">
       <Hero state={state} slice={slice} />
 
+      {waiting ? (
+        <Callout
+          tone="warning"
+          title={`${waiting.running} ${waiting.running === 1 ? 'session is' : 'sessions are'} still on the current account`}
+        >
+          <Stack gap="sm">
+            <Text size="xs">
+              {labelOf(waiting.account.provider)} binds an account when a session starts, so switching
+              now leaves {waiting.running === 1 ? 'that session' : 'those sessions'} on the account they
+              already hold. Restart {waiting.running === 1 ? 'it' : 'them'} afterwards from Orca's status
+              bar to move {waiting.running === 1 ? 'it' : 'them'} over.
+            </Text>
+            <Row gap="sm" wrap>
+              <Button
+                size="xs"
+                variant="solid"
+                icon="check"
+                disabled={read(busy) !== null}
+                onPress={() => void switchTo(waiting.account)}
+              >
+                Switch to {nameOf(waiting.account)}
+              </Button>
+              <Button size="xs" variant="outline" disabled={read(busy) !== null} onPress={() => set(pending, null)}>
+                Keep the current one
+              </Button>
+            </Row>
+          </Stack>
+        </Callout>
+      ) : null}
+
       {notice ? (
         <Callout tone="accent" title={`Switched to ${notice.name}`}>
           <Stack gap="sm">
             <Text size="xs">
               {notice.running > 0
-                ? `${notice.running} ${notice.running === 1 ? 'session is' : 'sessions are'} still on the old account. Orca binds an account when a session starts, so restart ${
+                ? `${notice.running} ${notice.running === 1 ? 'session is' : 'sessions are'} still on the old account. Restart ${
                     notice.running === 1 ? 'it' : 'them'
-                  } to move over — or open a new one.`
+                  } from Orca's status bar — Restart ${
+                    notice.running === 1 ? 'Session' : `${notice.running} Sessions`
+                  } — to continue on this account. New sessions already use it.`
                 : notice.running === 0
-                  ? 'No session of this harness is running here, so the next one you start uses this account. A session still running elsewhere keeps the old one.'
-                  : 'Orca binds an account when a session starts, so sessions already running keep the old one. Open a new session to use this account.'}
+                  ? 'No session of this harness is running here, so the next one you start uses this account.'
+                  : 'Sessions already running keep the account they started with. Orca\'s status bar restarts them; new ones use this account.'}
             </Text>
             <Button size="xs" variant="outline" icon="check" onPress={() => set(switched, null)}>
               Got it

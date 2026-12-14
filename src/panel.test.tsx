@@ -101,11 +101,16 @@ test('lists every provider with its usage and switches the inactive one', async 
   assert.ok(view.find({ text: '2.4M tokens · 4 sessions' }))
   assert.ok(view.find({ text: 'In use' }))
 
+  // Sessions are running, so the switch asks first, the way Orca's own switcher does.
   await view.press({ text: 'Switch' })
+  assert.deepEqual(selected, [])
+  assert.ok(view.find({ text: /2 sessions are still on the current account/ }))
+  await view.press({ text: 'Switch to Personal (Go)' })
   assert.deepEqual(selected, ['other-account'])
   // The one thing Orca does not say: the two sessions already running stay on the old account.
   assert.ok(view.find({ text: /Switched to Personal \(Go\)/ }))
   assert.ok(view.find({ text: /2 sessions are still on the old account/ }))
+  assert.ok(view.find({ text: /Restart 2 Sessions/ }))
   assert.equal(notified.length, 1)
   await view.press({ text: 'Got it' })
   assert.ok(!view.find({ text: /Switched to Personal \(Go\)/ }))
@@ -159,4 +164,27 @@ test('sums days into bars a narrow panel can draw, without losing a token', () =
   )
   // A range that already fits is left alone, so a 7-day chart keeps one bar per day.
   assert.equal(chartDays(days.slice(0, 7), 14).length, 7)
+})
+
+test('a running session stops the switch until the person confirms, and Cancel changes nothing', async () => {
+  const selected: string[] = []
+  const host = mockHost({
+    requests: {
+      'accounts.read': (): Snapshot => state,
+      'accounts.select': ({ accountId }: { accountId: string }) => {
+        selected.push(accountId)
+        return { ok: true }
+      }
+    },
+    results: { 'agents.list': agentsList(1), 'notifications.show': { delivered: true } }
+  })
+  const view = await mount(panel, { host })
+  await view.select({ label: 'Which view' }, 'accounts')
+  await view.press({ text: 'Switch' })
+  assert.ok(view.find({ text: /1 session is still on the current account/ }))
+  await view.press({ text: 'Keep the current one' })
+  assert.deepEqual(selected, [])
+  assert.ok(!view.find({ text: /still on the current account/ }))
+  assert.deepEqual(view.errors, [])
+  await view.unmount()
 })
