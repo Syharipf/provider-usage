@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" font-family="Inter">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#0b1410"/>
+      <stop offset="0.6" stop-color="#070d0a"/>
+      <stop offset="1" stop-color="#040806"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.76" cy="0.2" r="0.6">
+      <stop offset="0" stop-color="#22c55e" stop-opacity="0.20"/>
+      <stop offset="0.55" stop-color="#22c55e" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#22c55e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.1" cy="0.95" r="0.55">
+      <stop offset="0" stop-color="#14b8a6" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#14b8a6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bar" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#15803d" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#4ade80" stop-opacity="0.95"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#5eead4" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <rect width="1600" height="1000" fill="url(#grid)"/>
+  <rect width="1600" height="1000" fill="url(#glow)"/>
+  <rect width="1600" height="1000" fill="url(#glow2)"/>
+
+  <!-- the mark: three bars and the dot, the same one the icon carries -->
+  <g transform="translate(1010 150) scale(1.55)" opacity="0.95">
+    <rect x="0" y="176" width="44" height="88" rx="15" fill="url(#bar)"/>
+    <rect x="98" y="136" width="44" height="128" rx="15" fill="url(#bar)"/>
+    <rect x="196" y="98" width="44" height="166" rx="15" fill="url(#bar)"/>
+    <circle cx="22" cy="138" r="22" fill="#bef264"/>
+    <rect x="0" y="176" width="240" height="88" rx="15" fill="#22c55e" opacity="0.16" filter="url(#soft)"/>
+  </g>
+
+  <!-- title block -->
+  <text x="112" y="700" font-family="Inter Display, Inter" font-size="128" font-weight="700" fill="#fafafa" letter-spacing="-2">Provider Usage</text>
+  <text x="116" y="762" font-family="Inter" font-size="34" font-weight="400" fill="#8b9a92">Every provider you run, and what its sessions spent</text>
+
+  <!-- palette -->
+  <g transform="translate(116 826)">
+    <rect width="46" height="46" rx="12" fill="#1d3b2c"/>
+    <rect x="58" width="46" height="46" rx="12" fill="#226b45"/>
+    <rect x="116" width="46" height="46" rx="12" fill="#16a34a"/>
+    <rect x="174" width="46" height="46" rx="12" fill="#22c55e"/>
+    <rect x="232" width="46" height="46" rx="12" fill="#4ade80"/>
+    <rect x="290" width="46" height="46" rx="12" fill="#86efac"/>
+    <rect x="348" width="46" height="46" rx="12" fill="#bef264"/>
+    <rect x="406" width="46" height="46" rx="12" fill="#e2e8e4"/>
+  </g>
+
+  <!-- the reading itself, in the panel's own voice -->
+  <g font-family="JetBrains Mono, monospace" font-size="27">
+    <text x="1010" y="734" fill="#5d6f66" font-style="italic">// 7 days, 93 sessions</text>
+    <text x="1010" y="784" fill="#c9d6cf">codex</text>
+    <text x="1180" y="784" fill="#4ade80">1.1B tokens</text>
+    <text x="1400" y="784" fill="#5d6f66" font-size="23">93 runs</text>
+    <text x="1010" y="832" fill="#c9d6cf">claude</text>
+    <text x="1180" y="832" fill="#4ade80">29%</text>
+    <text x="1252" y="832" fill="#5d6f66" font-size="23">of window</text>
+    <text x="1010" y="880" fill="#c9d6cf">opencode</text>
+    <text x="1180" y="880" fill="#4ade80">12%</text>
+    <text x="1252" y="880" fill="#5d6f66" font-size="23">of window</text>
+    <text x="1010" y="936" fill="#5d6f66" font-style="italic">// one press switches accounts</text>
+  </g>
+</svg>
