@@ -58,16 +58,16 @@
 
   <!-- the reading itself, in the panel's own voice -->
   <g font-family="JetBrains Mono, monospace" font-size="27">
-    <text x="1010" y="734" fill="#5d6f66" font-style="italic">// 7 days, 93 sessions</text>
+    <text x="1010" y="734" fill="#5d6f66" font-style="italic">// 7 days, 375 sessions</text>
     <text x="1010" y="784" fill="#c9d6cf">codex</text>
-    <text x="1180" y="784" fill="#4ade80">1.1B tokens</text>
-    <text x="1400" y="784" fill="#5d6f66" font-size="23">93 runs</text>
+    <text x="1180" y="784" fill="#4ade80">577.2M</text>
+    <text x="1330" y="784" fill="#5d6f66" font-size="23">233 runs</text>
     <text x="1010" y="832" fill="#c9d6cf">claude</text>
-    <text x="1180" y="832" fill="#4ade80">29%</text>
-    <text x="1252" y="832" fill="#5d6f66" font-size="23">of window</text>
+    <text x="1180" y="832" fill="#4ade80">214.1M</text>
+    <text x="1330" y="832" fill="#5d6f66" font-size="23">86 runs</text>
     <text x="1010" y="880" fill="#c9d6cf">opencode</text>
-    <text x="1180" y="880" fill="#4ade80">12%</text>
-    <text x="1252" y="880" fill="#5d6f66" font-size="23">of window</text>
-    <text x="1010" y="936" fill="#5d6f66" font-style="italic">// one press switches accounts</text>
+    <text x="1180" y="880" fill="#4ade80">139.6M</text>
+    <text x="1330" y="880" fill="#5d6f66" font-size="23">56 runs</text>
+    <text x="1010" y="936" fill="#5d6f66" font-style="italic">// Maya (Plus) · one press switches</text>
   </g>
 </svg>

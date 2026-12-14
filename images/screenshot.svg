@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800">
+<defs><radialGradient id="glow" cx="0.5" cy="0.06" r="0.85"><stop offset="0" stop-color="#22c55e" stop-opacity="0.11"/><stop offset="1" stop-color="#22c55e" stop-opacity="0"/></radialGradient><filter id="shadow" x="-20%" y="-30%" width="140%" height="170%"><feDropShadow dx="0" dy="8" stdDeviation="14" flood-color="#000" flood-opacity="0.6"/></filter></defs>
+<rect x="0" y="0" width="1280" height="800" rx="0" fill="#0b1712"/>
+<rect x="0" y="0" width="1280" height="800" rx="0" fill="url(#glow)"/>
+<rect x="72" y="22" width="514" height="128" rx="10" fill="#101f1b" stroke="#1d3b2c" stroke-width="1" filter="url(#shadow)"/>
+<text x="88" y="44" font-family="Inter" font-size="13.5" font-weight="600" fill="#e6edf3">Provider Usage</text>
+<text x="88" y="60" font-family="Inter" font-size="11" font-weight="400" fill="#8b949e">Updated 0s ago · every 5s</text>
+<rect x="496" y="32" width="35" height="17" rx="8.5" fill="#16301f"/>
+<text x="513.64" y="43.92" font-family="Inter" font-size="9.5" font-weight="500" fill="#3fb950" text-anchor="middle">live</text>
+<circle cx="503" cy="40.5" r="2.6" fill="#3fb950"/>
+<path d="M567.4 40.6a5.6 5.6 0 1 1-1.7-4" fill="none" stroke="#8b949e" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M567.6 32.6l0 4.2 4.2 0" fill="none" stroke="#8b949e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="88" y="96" font-family="Inter" font-size="25" font-weight="700" fill="#e6edf3">930.9M</text>
+<text x="194" y="96" font-family="Inter" font-size="11.5" font-weight="400" fill="#8b949e">tokens · 375 sessions</text>
+<line x1="88" y1="110" x2="570" y2="110" stroke="#1d3b2c"/>
+<image x="88" y="120" width="40" height="40" href="../assets/marks/codex.png"/>
+<text x="140" y="136" font-family="Inter" font-size="13.5" font-weight="600" fill="#e6edf3">Maya (Plus)</text>
+<text x="140" y="152" font-family="Inter" font-size="11" font-weight="400" fill="#8b949e">41% of tightest window</text>
+<rect x="486" y="130" width="84" height="24" rx="6" fill="#0d1117" stroke="#2b3440" stroke-width="1"/>
+<path d="M501.025 140.0l3.2 3.4l5.6-6.4" fill="none" stroke="#8b949e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="536.0" y="146.0" font-family="Inter" font-size="11.5" font-weight="500" fill="#8b949e" text-anchor="middle">In use</text>
+<rect x="706" y="22" width="514" height="128" rx="10" fill="#101f1b" stroke="#1d3b2c" stroke-width="1" filter="url(#shadow)"/>
+<text x="722" y="44" font-family="Inter" font-size="13.5" font-weight="600" fill="#e6edf3">Provider Usage</text>
+<text x="722" y="60" font-family="Inter" font-size="11" font-weight="400" fill="#8b949e">Updated 0s ago · every 5s</text>
+<rect x="1130" y="32" width="35" height="17" rx="8.5" fill="#16301f"/>
+<text x="1147.64" y="43.92" font-family="Inter" font-size="9.5" font-weight="500" fill="#3fb950" text-anchor="middle">live</text>
+<circle cx="1137" cy="40.5" r="2.6" fill="#3fb950"/>
+<path d="M1201.4 40.6a5.6 5.6 0 1 1-1.7-4" fill="none" stroke="#8b949e" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M1201.6 32.6l0 4.2 4.2 0" fill="none" stroke="#8b949e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="722" y="96" font-family="Inter" font-size="25" font-weight="700" fill="#e6edf3">930.9M</text>
+<text x="828" y="96" font-family="Inter" font-size="11.5" font-weight="400" fill="#8b949e">tokens · 375 sessions</text>
+<line x1="722" y1="110" x2="1204" y2="110" stroke="#1d3b2c"/>
+<image x="722" y="120" width="40" height="40" href="../assets/marks/codex.png"/>
+<text x="774" y="136" font-family="Inter" font-size="13.5" font-weight="600" fill="#e6edf3">Maya (Plus)</text>
+<text x="774" y="152" font-family="Inter" font-size="11" font-weight="400" fill="#8b949e">41% of tightest window</text>
+<rect x="1120" y="130" width="84" height="24" rx="6" fill="#0d1117" stroke="#2b3440" stroke-width="1"/>
+<path d="M1135.025 140.0l3.2 3.4l5.6-6.4" fill="none" stroke="#8b949e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1170.0" y="146.0" font-family="Inter" font-size="11.5" font-weight="500" fill="#8b949e" text-anchor="middle">In use</text>
+<text x="84" y="184" font-family="Inter" font-size="13" font-weight="600" fill="#e6edf3">Usage</text>
+<line x1="82" y1="194" x2="120.0" y2="194" stroke="#e6edf3" stroke-width="2"/>
+<text x="142.0" y="184" font-family="Inter" font-size="13" font-weight="400" fill="#8b949e">Accounts</text>
+<text x="718" y="184" font-family="Inter" font-size="13" font-weight="400" fill="#8b949e">Usage</text>
+<text x="776.0" y="184" font-family="Inter" font-size="13" font-weight="600" fill="#e6edf3">Accounts</text>
+<line x1="774.0" y1="194" x2="833.6" y2="194" stroke="#e6edf3" stroke-width="2"/>
+<text x="84" y="226" font-family="Inter" font-size="12" font-weight="600" fill="#e6edf3">7d</text>
+<line x1="83" y1="236" x2="99" y2="236" stroke="#e6edf3" stroke-width="2"/>
+<text x="126" y="226" font-family="Inter" font-size="12" font-weight="400" fill="#8b949e">30d</text>
+<text x="168" y="226" font-family="Inter" font-size="12" font-weight="400" fill="#8b949e">90d</text>
+<text x="210" y="226" font-family="Inter" font-size="12" font-weight="400" fill="#8b949e">All</text>
+<rect x="84" y="248" width="245" height="62" rx="8" fill="#0d1117" stroke="#1c242c" stroke-width="1"/>
+<text x="96" y="267" font-family="Inter" font-size="10.5" font-weight="400" fill="#8b949e">tokens</text>
+<text x="96" y="289" font-family="Inter" font-size="15" font-weight="600" fill="#e6edf3">930.9M</text>
+<text x="96" y="303" font-family="Inter" font-size="10.5" font-weight="400" fill="#8b949e">2.5M per session</text>
+<rect x="341" y="248" width="245" height="62" rx="8" fill="#0d1117" stroke="#1c242c" stroke-width="1"/>
+<text x="353" y="267" font-family="Inter" font-size="10.5" font-weight="400" fill="#8b949e">sessions</text>
+<text x="353" y="289" font-family="Inter" font-size="15" font-weight="600" fill="#e6edf3">375</text>
+<text x="353" y="303" font-family="Inter" font-size="10.5" font-weight="400" fill="#8b949e">6 active days</text>
+<rect x="84" y="318" width="245" height="62" rx="8" fill="#0d1117" stroke="#1c242c" stroke-width="1"/>
+<text x="96" y="337" font-family="Inter" font-size="10.5" font-weight="400" fill="#8b949e">models</text>
+<text x="96" y="359" font-family="Inter" font-size="15" font-weight="600" fill="#e6edf3">6</text>
+<text x="96" y="373" font-family="Inter" font-size="10.5" font-weight="400" fill="#8b949e">gpt-5.2-codex leads</text>
+<rect x="341" y="318" width="245" height="62" rx="8" fill="#0d1117" stroke="#1c242c" stroke-width="1"/>
+<text x="353" y="337" font-family="Inter" font-size="10.5" font-weight="400" fill="#8b949e">projects</text>
+<text x="353" y="359" font-family="Inter" font-size="15" font-weight="600" fill="#e6edf3">5</text>
+<text x="353" y="373" font-family="Inter" font-size="10.5" font-weight="400" fill="#8b949e">provider-usage</text>
+<rect x="718" y="248" width="245" height="62" rx="8" fill="#0d1117" stroke="#1c242c" stroke-width="1"/>
+<text x="730" y="267" font-family="Inter" font-size="10.5" font-weight="400" fill="#8b949e">accounts</text>
+<text x="730" y="289" font-family="Inter" font-size="15" font-weight="600" fill="#e6edf3">8</text>
+<text x="730" y="303" font-family="Inter" font-size="10.5" font-weight="400" fill="#8b949e">5 harnesses</text>
+<rect x="975" y="248" width="245" height="62" rx="8" fill="#0d1117" stroke="#1c242c" stroke-width="1"/>
+<text x="987" y="267" font-family="Inter" font-size="10.5" font-weight="400" fill="#8b949e">available</text>
+<text x="987" y="289" font-family="Inter" font-size="15" font-weight="600" fill="#3fb950">5</text>
+<text x="987" y="303" font-family="Inter" font-size="10.5" font-weight="400" fill="#8b949e">with room left</text>
+<rect x="718" y="318" width="245" height="62" rx="8" fill="#0d1117" stroke="#1c242c" stroke-width="1"/>
+<text x="730" y="337" font-family="Inter" font-size="10.5" font-weight="400" fill="#8b949e">spent</text>
+<text x="730" y="359" font-family="Inter" font-size="15" font-weight="600" fill="#f85149">1</text>
+<text x="730" y="373" font-family="Inter" font-size="10.5" font-weight="400" fill="#8b949e">switch accounts</text>
+<rect x="975" y="318" width="245" height="62" rx="8" fill="#0d1117" stroke="#1c242c" stroke-width="1"/>
+<text x="987" y="337" font-family="Inter" font-size="10.5" font-weight="400" fill="#8b949e">next reset</text>
+<text x="987" y="359" font-family="Inter" font-size="15" font-weight="600" fill="#e6edf3">1h 08m</text>
+<text x="987" y="373" font-family="Inter" font-size="10.5" font-weight="400" fill="#8b949e">at 07:50 PM</text>
+<rect x="84" y="404" width="490" height="150" rx="10" fill="#0d1117" stroke="#1c242c" stroke-width="1"/>
+<text x="100" y="428" font-family="Inter" font-size="12.5" font-weight="600" fill="#e6edf3">Daily tokens</text>
+<text x="100" y="445" font-family="Inter" font-size="11" font-weight="400" fill="#8b949e">Each session counted on the day it last ran.</text>
+<rect x="106" y="513" width="22" height="19" rx="3" fill="#1d3b2c"/>
+<rect x="141" y="496" width="22" height="36" rx="3" fill="#1d3b2c"/>
+<rect x="176" y="480" width="22" height="52" rx="3" fill="#1d3b2c"/>
+<rect x="211" y="502" width="22" height="30" rx="3" fill="#1d3b2c"/>
+<rect x="246" y="489" width="22" height="43" rx="3" fill="#1d3b2c"/>
+<rect x="281" y="491" width="22" height="41" rx="3" fill="#1d3b2c"/>
+<rect x="316" y="466" width="22" height="66" rx="3" fill="#1d3b2c"/>
+<text x="106" y="548" font-family="Inter" font-size="10" font-weight="400" fill="#8b949e">Dec 8</text>
+<text x="329.0" y="548" font-family="Inter" font-size="10" font-weight="400" fill="#8b949e" text-anchor="middle">peak 214M</text>
+<text x="552" y="548" font-family="Inter" font-size="10" font-weight="400" fill="#8b949e" text-anchor="end">Dec 14</text>
+<rect x="84" y="566" width="490" height="190" rx="10" fill="#0d1117" stroke="#1c242c" stroke-width="1"/>
+<text x="100" y="590" font-family="Inter" font-size="12.5" font-weight="600" fill="#e6edf3">By harness</text>
+<text x="100" y="607" font-family="Inter" font-size="11" font-weight="400" fill="#8b949e">Share of the tokens in this range.</text>
+<text x="100" y="630" font-family="Inter" font-size="10" font-weight="400" fill="#6e7681">1</text>
+<text x="118" y="630" font-family="Inter" font-size="11.5" font-weight="500" fill="#e6edf3">Codex</text>
+<text x="482" y="630" font-family="Inter" font-size="10" font-weight="400" fill="#8b949e" text-anchor="end">62%</text>
+<text x="558" y="630" font-family="Inter" font-size="10.5" font-weight="500" fill="#e6edf3" text-anchor="end">577.2M</text>
+<rect x="118" y="638" width="440" height="6" rx="3" fill="#071d12"/>
+<rect x="118" y="638" width="273" height="6" rx="3" fill="#238636"/>
+<text x="118" y="657" font-family="Inter" font-size="10" font-weight="400" fill="#8b949e">233 sessions</text>
+<text x="100" y="676" font-family="Inter" font-size="10" font-weight="400" fill="#6e7681">2</text>
+<text x="118" y="676" font-family="Inter" font-size="11.5" font-weight="500" fill="#e6edf3">Claude</text>
+<text x="482" y="676" font-family="Inter" font-size="10" font-weight="400" fill="#8b949e" text-anchor="end">23%</text>
+<text x="558" y="676" font-family="Inter" font-size="10.5" font-weight="500" fill="#e6edf3" text-anchor="end">214.1M</text>
+<rect x="118" y="684" width="440" height="6" rx="3" fill="#071d12"/>
+<rect x="118" y="684" width="101" height="6" rx="3" fill="#d29922"/>
+<text x="118" y="703" font-family="Inter" font-size="10" font-weight="400" fill="#8b949e">86 sessions</text>
+<text x="100" y="722" font-family="Inter" font-size="10" font-weight="400" fill="#6e7681">3</text>
+<text x="118" y="722" font-family="Inter" font-size="11.5" font-weight="500" fill="#e6edf3">OpenCode</text>
+<text x="482" y="722" font-family="Inter" font-size="10" font-weight="400" fill="#8b949e" text-anchor="end">15%</text>
+<text x="558" y="722" font-family="Inter" font-size="10.5" font-weight="500" fill="#e6edf3" text-anchor="end">139.6M</text>
+<rect x="118" y="730" width="440" height="6" rx="3" fill="#071d12"/>
+<rect x="118" y="730" width="66" height="6" rx="3" fill="#3fb950"/>
+<text x="118" y="749" font-family="Inter" font-size="10" font-weight="400" fill="#8b949e">56 sessions</text>
+<rect x="84" y="768" width="490" height="166" rx="10" fill="#0d1117" stroke="#1c242c" stroke-width="1"/>
+<text x="100" y="792" font-family="Inter" font-size="12.5" font-weight="600" fill="#e6edf3">Models</text>
+<text x="100" y="809" font-family="Inter" font-size="11" font-weight="400" fill="#8b949e">Largest first, in this range.</text>
+<rect x="718" y="390" width="490" height="96" rx="8" fill="#0f1318" stroke="#1c242c" stroke-width="1"/>
+<rect x="718" y="390" width="3" height="96" rx="0" fill="#d29922"/>
+<path d="M742 400l6 10.5h-12z" fill="none" stroke="#d29922" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M742 404.2v3.4" stroke="#d29922" stroke-width="1.4" stroke-linecap="round"/>
+<circle cx="742" cy="409.4" r="0.8" fill="#d29922"/>
+<text x="758" y="413" font-family="Inter" font-size="12" font-weight="600" fill="#e6edf3">1 of 8 accounts spent</text>
+<text x="736" y="432" font-family="Inter" font-size="11" font-weight="400" fill="#8b949e">Studio (Team) has the most room left: 52% of its window free.</text>
+<rect x="736" y="446" width="454" height="26" rx="6" fill="#0d1117" stroke="#2b3440" stroke-width="1"/>
+<path d="M928.4499999999999 458.6a5.6 5.6 0 1 1-1.7-4" fill="none" stroke="#e6edf3" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M928.65 450.6l0 4.2 4.2 0" fill="none" stroke="#e6edf3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="971.0" y="463.0" font-family="Inter" font-size="11.5" font-weight="500" fill="#e6edf3" text-anchor="middle">Switch to it</text>
+<rect x="718" y="498" width="490" height="32" rx="7" fill="#0d1117" stroke="#1c242c" stroke-width="1"/>
+<text x="730" y="519" font-family="Inter" font-size="11.5" font-weight="500" fill="#e6edf3">All (8)</text>
+<path d="M1184 510l4 5 4-5" fill="none" stroke="#8b949e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="718" y="546" width="490" height="198" rx="10" fill="#0d1117" stroke="#1c242c" stroke-width="1"/>
+<image x="732" y="560" width="40" height="40" href="../assets/marks/codex.png"/>
+<text x="784" y="576" font-family="Inter" font-size="12.5" font-weight="600" fill="#e6edf3">Maya (Plus)</text>
+<text x="784" y="592" font-family="Inter" font-size="10.5" font-weight="400" fill="#8b949e">maya@example.com</text>
+<rect x="784" y="600" width="46" height="17" rx="8.5" fill="#16301f"/>
+<text x="806.96" y="611.92" font-family="Inter" font-size="9.5" font-weight="500" fill="#3fb950" text-anchor="middle">Active</text>
+<rect x="835.92" y="600" width="35" height="17" rx="8.5" fill="#0d2a3a"/>
+<text x="853.56" y="611.92" font-family="Inter" font-size="9.5" font-weight="500" fill="#58a6ff" text-anchor="middle">plus</text>
+<text x="732" y="634" font-family="Inter" font-size="10.5" font-weight="500" fill="#e6edf3">5h window</text>
+<text x="1194" y="634" font-family="Inter" font-size="10.5" font-weight="600" fill="#3fb950" text-anchor="end">41%</text>
+<rect x="732" y="640" width="462" height="6" rx="3" fill="#071d12"/>
+<rect x="732" y="640" width="189" height="6" rx="3" fill="#3fb950"/>
+<text x="732" y="660" font-family="Inter" font-size="10" font-weight="400" fill="#8b949e">resets in 2h 41m</text>
+<text x="1194" y="660" font-family="Inter" font-size="10" font-weight="400" fill="#8b949e" text-anchor="end">09:23 PM</text>
+<text x="732" y="676" font-family="Inter" font-size="10.5" font-weight="500" fill="#e6edf3">7d window</text>
+<text x="1194" y="676" font-family="Inter" font-size="10.5" font-weight="600" fill="#3fb950" text-anchor="end">63%</text>
+<rect x="732" y="682" width="462" height="6" rx="3" fill="#071d12"/>
+<rect x="732" y="682" width="291" height="6" rx="3" fill="#3fb950"/>
+<text x="732" y="702" font-family="Inter" font-size="10" font-weight="400" fill="#8b949e">resets in 3d 5h</text>
+<text x="1194" y="702" font-family="Inter" font-size="10" font-weight="400" fill="#8b949e" text-anchor="end">Dec 17 11:18 AM</text>
+<line x1="732" y1="712" x2="1194" y2="712" stroke="#1c242c"/>
+<text x="732" y="732" font-family="Inter" font-size="10.5" font-weight="400" fill="#8b949e">512.0M tokens · 233 sessions</text>
+<rect x="1118" y="720" width="76" height="22" rx="6" fill="#0d1117" stroke="#2b3440" stroke-width="1"/>
+<path d="M1129.025 729.0l3.2 3.4l5.6-6.4" fill="none" stroke="#8b949e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1164.0" y="735.0" font-family="Inter" font-size="11.5" font-weight="500" fill="#8b949e" text-anchor="middle">In use</text>
+<rect x="718" y="750" width="490" height="198" rx="10" fill="#0d1117" stroke="#1c242c" stroke-width="1"/>
+<image x="732" y="764" width="40" height="40" href="../assets/marks/codex.png"/>
+<text x="784" y="780" font-family="Inter" font-size="12.5" font-weight="600" fill="#e6edf3">Studio (Team)</text>
+<text x="784" y="796" font-family="Inter" font-size="10.5" font-weight="400" fill="#8b949e">studio@example.com</text>
+<rect x="784" y="804" width="35" height="17" rx="8.5" fill="#0d2a3a"/>
+<text x="801.64" y="815.92" font-family="Inter" font-size="9.5" font-weight="500" fill="#58a6ff" text-anchor="middle">team</text>
+<text x="732" y="838" font-family="Inter" font-size="10.5" font-weight="500" fill="#e6edf3">5h window</text>
+<text x="1194" y="838" font-family="Inter" font-size="10.5" font-weight="600" fill="#3fb950" text-anchor="end">38%</text>
+<rect x="732" y="844" width="462" height="6" rx="3" fill="#071d12"/>
+<rect x="732" y="844" width="176" height="6" rx="3" fill="#3fb950"/>
+<text x="732" y="864" font-family="Inter" font-size="10" font-weight="400" fill="#8b949e">resets in 1h 08m</text>
+<text x="1194" y="864" font-family="Inter" font-size="10" font-weight="400" fill="#8b949e" text-anchor="end">07:50 PM</text>
+<text x="732" y="880" font-family="Inter" font-size="10.5" font-weight="500" fill="#e6edf3">7d window</text>
+<text x="1194" y="880" font-family="Inter" font-size="10.5" font-weight="600" fill="#3fb950" text-anchor="end">48%</text>
+<rect x="732" y="886" width="462" height="6" rx="3" fill="#071d12"/>
+<rect x="732" y="886" width="222" height="6" rx="3" fill="#3fb950"/>
+<text x="732" y="906" font-family="Inter" font-size="10" font-weight="400" fill="#8b949e">resets in 4d 2h</text>
+<text x="1194" y="906" font-family="Inter" font-size="10" font-weight="400" fill="#8b949e" text-anchor="end">Dec 18 08:12 AM</text>
+<line x1="732" y1="916" x2="1194" y2="916" stroke="#1c242c"/>
+<text x="732" y="936" font-family="Inter" font-size="10.5" font-weight="400" fill="#8b949e">298.4M tokens · 104 sessions</text>
+<rect x="1118" y="924" width="76" height="22" rx="6" fill="#0d1117" stroke="#2b3440" stroke-width="1"/>
+<text x="1156.0" y="939.0" font-family="Inter" font-size="11.5" font-weight="500" fill="#e6edf3" text-anchor="middle">Switch</text>
+</svg>

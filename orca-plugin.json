@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "id": "provider-usage",
   "name": "Provider Usage",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "execution": "trusted-worker",
   "description": "Every provider you run \u2014 Codex, Claude, OpenCode, Devin, Antigravity \u2014 with what its sessions spent: 7/30/90-day token totals by harness, model and project, plus each account's rate-limit windows, reset times and one press to switch.",
   "author": {
