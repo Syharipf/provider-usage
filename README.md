@@ -1,5 +1,9 @@
 # Provider Usage
 
+An Orca plugin: every provider you run, and what its sessions spent.
+
+![Provider Usage: the Usage view and the Accounts view](images/screenshot-both.png)
+
 Every managed provider account Orca knows, and what its sessions spent. Two views:
 
 - **Usage** — a 7d / 30d / 90d / all range over each account's own session records: tokens and
@@ -62,6 +66,18 @@ Harness marks in `assets/marks/` come from the LobeHub icon set (`@lobehub/icons
 and are trimmed, then padded back to one square canvas so every vendor's mark fills the same optical
 box. They are drawn inside a fixed, non-shrinking box, so a long account name truncates instead of
 squeezing the logo.
+
+## Install
+
+From the catalog once published, or straight from this repository:
+
+```sh
+orca plugin install syharipf/provider-usage
+```
+
+Orca prints a fingerprint and the exact `--approve` command the first time, because the plugin runs
+its own worker code with your user's access to this machine. It reads local files only: nothing is
+uploaded.
 
 ## Develop
 

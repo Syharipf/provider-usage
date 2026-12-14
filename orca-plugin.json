@@ -60,5 +60,16 @@
     {
       "kind": "storage:own"
     }
+  ],
+  "cover": {
+    "path": "images/cover.png",
+    "alt": "Provider Usage in an Orca window: 7-day token totals by harness and a daily chart, beside the accounts view with each rate-limit window"
+  },
+  "screenshots": [
+    {
+      "path": "images/screenshot-both.png",
+      "alt": "Provider Usage in an Orca window: the Usage view with 7-day token totals by harness, model and project beside the Accounts view with each rate-limit window",
+      "caption": "Token totals by range, harness, model and project \u2014 and every account with its windows"
+    }
   ]
 }
